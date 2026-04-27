@@ -3,3 +3,4 @@ build/
 dist/
 pypi_env/
 *.egg-info/
+__pycache__/
