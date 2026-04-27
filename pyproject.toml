@@ -1,0 +1,16 @@
+[project]
+name = "loadtester"
+version = "0.1.3"
+description = "Reusable high-performance HTTP load testing library"
+authors = [{ name = "Samarth Sikotara" }]
+readme = "README.md"
+license = "MIT"
+dependencies = ["requests"]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["loadtester*"]
+exclude = ["pypi_env*", "examples*"]
